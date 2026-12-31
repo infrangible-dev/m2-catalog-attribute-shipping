@@ -72,7 +72,7 @@ class Calculator
                 if ($rate->calculation === Calculation::CART) {
                     $chargedOnce[ $index ] = $rate->price;
                 } else {
-                    $price += $rate->price * ($rate->calculation === Calculation::PIECE ? $this->getQty($item) : 1);
+                    $price += $rate->price * ($rate->calculation === Calculation::PIECE ? (float)$item->getQty() : 1);
                 }
             }
         }
@@ -160,19 +160,5 @@ class Calculator
             $rate->attributeId,
             $storeId
         );
-    }
-
-    /**
-     * Returns the quantity of an item.
-     *
-     * @param AbstractItem $item
-     *
-     * @return float
-     */
-    private function getQty(AbstractItem $item): float
-    {
-        $qty = $item->getQty();
-
-        return is_numeric($qty) ? (float)$qty : 0.0;
     }
 }
