@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="infrangible_attribute_shipping_rate" resource="default" engine="innodb" comment="Shipping Rates by Product Attributes">
+        <column xsi:type="int" name="rate_id" unsigned="true" nullable="false" identity="true" comment="Rate ID"/>
+        <column xsi:type="varchar" name="country_id" length="2" nullable="true" comment="Destination Country"/>
+        <column xsi:type="smallint" name="attribute_id" unsigned="true" nullable="false" comment="Attribute ID"/>
+        <column xsi:type="varchar" name="operator" length="10" nullable="false" comment="Operator"/>
+        <column xsi:type="text" name="value" nullable="true" comment="Value"/>
+        <column xsi:type="decimal" name="price" precision="20" scale="4" unsigned="true" nullable="false" default="0" comment="Shipping Price"/>
+        <column xsi:type="varchar" name="calculation" length="10" nullable="false" default="piece" comment="Calculation"/>
+        <column xsi:type="int" name="position" unsigned="true" nullable="false" default="0" comment="Position"/>
+        <column xsi:type="boolean" name="is_last" nullable="false" default="0" comment="Stop After Match"/>
+        <column xsi:type="boolean" name="active" nullable="false" default="0" comment="Active"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="rate_id"/>
+        </constraint>
+        <constraint xsi:type="foreign" referenceId="INFRANGIBLE_ATTR_SHIPPING_RATE_ATTR_ID_EAV_ATTR_ATTR_ID" table="infrangible_attribute_shipping_rate" column="attribute_id" referenceTable="eav_attribute" referenceColumn="attribute_id" onDelete="CASCADE"/>
+    </table>
+</schema>
