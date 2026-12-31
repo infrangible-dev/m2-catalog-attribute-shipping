@@ -12,6 +12,7 @@ namespace Infrangible\CatalogAttributeShipping\Model;
 
 use FeWeDev\Base\Variables;
 use Infrangible\CatalogAttributeShipping\Model\Config\Source\Calculation;
+use Infrangible\Core\Model\ValueMatcher;
 use Magento\Framework\Exception\LocalizedException;
 use Magento\Quote\Model\Quote\Item\AbstractItem;
 

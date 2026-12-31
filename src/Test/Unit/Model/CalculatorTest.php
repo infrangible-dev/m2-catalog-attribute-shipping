@@ -14,7 +14,7 @@ use FeWeDev\Base\Variables;
 use Infrangible\CatalogAttributeShipping\Model\ActiveRate;
 use Infrangible\CatalogAttributeShipping\Model\Calculator;
 use Infrangible\CatalogAttributeShipping\Model\ProductValues;
-use Infrangible\CatalogAttributeShipping\Model\ValueMatcher;
+use Infrangible\Core\Model\ValueMatcher;
 use Magento\Catalog\Model\Product;
 use Magento\Framework\Exception\LocalizedException;
 use Magento\Quote\Model\Quote\Item;
