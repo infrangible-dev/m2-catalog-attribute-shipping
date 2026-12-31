@@ -29,7 +29,7 @@ Example: a parcel costs 5.90 per cart, a bulky product additionally 25.00 per pi
 ## Behavior
 
 - **Products without rate:** by default, the shipping method is not offered if one of the products has no rate. It can
-  also ship these products for free.
+  also ship these products for free. If none of the products has a rate, the method is never offered.
 - **Configurable products and bundles:** the selected variant or one of the bundled products has to match. A variant
   without a value uses the one of its configurable product.
 - **Free shipping** of cart price rules applies to the single products or the whole cart.
