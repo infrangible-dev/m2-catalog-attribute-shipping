@@ -1,0 +1,53 @@
+{
+    "name": "infrangible/m2-catalog-attribute-shipping",
+    "description": "Shipping method with prices by product attributes, for example a surcharge for bulky goods, per piece, product or cart.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "keywords": [
+        "Magento",
+        "Magento 2",
+        "Adobe Commerce",
+        "Shipping method",
+        "Shipping rates",
+        "Bulky goods",
+        "Shipping surcharge",
+        "Product attributes"
+    ],
+    "homepage": "https://www.infrangible.dev/modules/catalog-attribute-shipping",
+    "authors": [
+        {
+            "name": "Andreas Knollmann",
+            "email": "a.knollmann@seak.dev",
+            "homepage": "https://www.seak.dev",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-mbstring": "*",
+        "fewedev/base": "~2.4.3",
+        "infrangible/m2-backend-widget": "~4.0.10",
+        "infrangible/m2-core": "~5.0.12",
+        "infrangible/m2-foundation": "~3.0.3",
+        "magento/framework": "~103.0.6",
+        "magento/module-catalog": "~104.0.6",
+        "magento/module-catalog-rule": "~101.2.6",
+        "magento/module-config": "~101.2.6",
+        "magento/module-eav": "~102.1.6",
+        "magento/module-quote": "~101.2.6",
+        "magento/module-shipping": "~100.4.6",
+        "psr/log": "~2.0.0||~3.0.0"
+    },
+    "autoload": {
+        "files": [
+            "src/registration.php"
+        ],
+        "psr-4": {
+            "Infrangible\\CatalogAttributeShipping\\": "src"
+        }
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
+    }
+}

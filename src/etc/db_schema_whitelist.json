@@ -1,0 +1,20 @@
+{
+    "infrangible_attribute_shipping_rate": {
+        "column": {
+            "rate_id": true,
+            "country_id": true,
+            "attribute_id": true,
+            "operator": true,
+            "value": true,
+            "price": true,
+            "calculation": true,
+            "position": true,
+            "is_last": true,
+            "active": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "INFRANGIBLE_ATTR_SHIPPING_RATE_ATTR_ID_EAV_ATTR_ATTR_ID": true
+        }
+    }
+}
